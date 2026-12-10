@@ -3,7 +3,7 @@
  "package": "pydeseq2",
  "version": "1.0.0",
  "title": "مكتبة pydeseq2 للغة APL",
- "description": "مكتبة pydeseq2 للغة APL. كلمات عربية للغة APL تلف حزمة pydeseq2.",
+ "description": "تحليل التعبير الجيني التفاضلي بأسماء عربية: النماذج والاستدلال والبحث الشبكي.",
  "entry": "pydeseq2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
