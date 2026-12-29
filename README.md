@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pydeseq2 للغة APL
 
 مكتبة pydeseq2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydeseq2`.
